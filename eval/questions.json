@@ -1,0 +1,123 @@
+{
+  "k": 5,
+  "questions": [
+    {
+      "id": "q01",
+      "question": "What is the September 2027 application deadline at Gulf Horizon University?",
+      "answerable": true,
+      "document": "gulf-horizon-admissions-guide.md",
+      "page": 1
+    },
+    {
+      "id": "q02",
+      "question": "What IELTS score does BSc Computer Science require?",
+      "answerable": true,
+      "document": "gulf-horizon-admissions-guide.md",
+      "page": 2
+    },
+    {
+      "id": "q03",
+      "question": "Where are diploma admission files reviewed?",
+      "answerable": true,
+      "document": "gulf-horizon-admissions-guide.md",
+      "page": 3
+    },
+    {
+      "id": "q04",
+      "question": "How many days after the deadline is an incomplete admission file closed?",
+      "answerable": true,
+      "document": "gulf-horizon-admissions-guide.md",
+      "page": 4
+    },
+    {
+      "id": "q05",
+      "question": "Is the medical fitness test done before or after the student lands?",
+      "answerable": true,
+      "document": "student-visa-checklist.md",
+      "page": 2
+    },
+    {
+      "id": "q06",
+      "question": "What visa processing charge do diploma students pay?",
+      "answerable": true,
+      "document": "student-visa-checklist.md",
+      "page": 3
+    },
+    {
+      "id": "q07",
+      "question": "What is the yearly tuition for MSc Data Analytics?",
+      "answerable": true,
+      "document": "fee-and-refund-policy.md",
+      "page": 1
+    },
+    {
+      "id": "q08",
+      "question": "What tuition refund applies if a student withdraws 21 days before the intake start?",
+      "answerable": true,
+      "document": "fee-and-refund-policy.md",
+      "page": 2
+    },
+    {
+      "id": "q09",
+      "question": "If the visa is rejected, is the visa processing charge refunded?",
+      "answerable": true,
+      "document": "fee-and-refund-policy.md",
+      "page": 3
+    },
+    {
+      "id": "q10",
+      "question": "Can diploma students book a room in Maple House?",
+      "answerable": true,
+      "document": "accommodation-faq.md",
+      "page": 3
+    },
+    {
+      "id": "q11",
+      "question": "What are the quiet hours in student housing?",
+      "answerable": true,
+      "document": "accommodation-faq.md",
+      "page": 2
+    },
+    {
+      "id": "q12",
+      "question": "How much is the student housing deposit?",
+      "answerable": true,
+      "document": "accommodation-faq.md",
+      "page": 2
+    },
+    {
+      "id": "q13",
+      "question": "When is the biometrics makeup slot?",
+      "answerable": true,
+      "document": "student-visa-checklist.md",
+      "page": 4
+    },
+    {
+      "id": "q14",
+      "question": "What is the late instalment fee?",
+      "answerable": true,
+      "document": "fee-and-refund-policy.md",
+      "page": 4
+    },
+    {
+      "id": "q15",
+      "question": "How much does a campus parking permit cost at Gulf Horizon University?",
+      "answerable": false
+    },
+    {
+      "id": "q16",
+      "question": "Does Gulf Horizon University have a campus in Abu Dhabi?",
+      "answerable": false
+    },
+    {
+      "id": "q17",
+      "question": "If a student misses their flight, will the university refund the airline ticket?",
+      "answerable": false
+    },
+    {
+      "id": "q18",
+      "question": "What is the capital of the UAE?",
+      "answerable": false
+    }
+  ]
+}
