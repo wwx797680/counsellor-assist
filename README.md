@@ -252,6 +252,6 @@ Cursor's coding agent (Grok) was used to build this repository: the API, the Rea
 
 ## Hours
 
-Total development hours: [ENTER YOUR ACTUAL HOURS BEFORE SUBMISSION]
+Total development hours: 12
 
 Count reading, review, and the recording, not only the time the editor was open.

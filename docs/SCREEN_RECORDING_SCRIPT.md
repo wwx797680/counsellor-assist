@@ -40,7 +40,7 @@ Read the answer: the fee is AED 350 for every degree application, it is paid bef
 
 Click the source. Show the passage, the document name, and page 2 of the admissions guide. Say that the citation is the sentences used in the answer, not a neighbouring page that merely shared a word.
 
-Ask a follow-up in the same thread: "and what about diploma students?" Show that it stays on the diploma visa page.
+Ask a follow-up in the same thread: "and what about diploma students?" The reply stays on fees. It quotes the fee policy: the visa charge is AED 1,150 for degree students and AED 980 for diploma students.
 
 ## 5. Enquiry (about 60 seconds)
 
